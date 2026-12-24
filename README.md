@@ -1,21 +1,12 @@
  <h1 align="center">Hi 👋, I'm Mohd Azeem</h1>
 <h3 align="center">Aspiring Data Analyst | Business Intelligence | Data Visualization</h3>
-
 <p align="center">
   <img
-    src="customer-churn-dashboard.png"
+    src="DataVista%20Customer%20Churn%20Dashboard%20%281%29.png"
     alt="Customer Churn Analysis Dashboard"
     width="100%"
   />
 </p>
-
-<h3 align="center">
-  📊 Customer Churn Analysis | Python • SQL • Power BI
-</h3>
-
-
----
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Turning+Data+Into+Insights;Building+Real-World+Analytics+Projects" />
 </p>
