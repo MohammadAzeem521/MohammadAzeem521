@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="C:\Users\ASUS-\Desktop\customer churn analysis\Power BI\Figure_15_full_dashboard.png"
+    src="customer-churn-dashboard.png"
     alt="Customer Churn Analysis Dashboard"
     width="100%"
   />
@@ -12,6 +12,7 @@
 <h3 align="center">
   📊 Customer Churn Analysis | Python • SQL • Power BI
 </h3>
+
 
 ---
 
